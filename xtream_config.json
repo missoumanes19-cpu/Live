@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "server_name": "ANES TV",
+  "message": "",
+  "maintenance": false,
+  "min_version": "",
+  "update_url": "",
+  "epg_url": "",
+  "xtream_servers": [
+    {
+      "server_name": "top tv ",
+      "host": "http://1serverx.com:80",
+      "username": "3448580271",
+      "password": "6032339594"
+    },
+    {
+      "server_name": "2",
+      "host": "http://getmyliontv.com:80",
+      "username": "qWtBp8fA",
+      "password": "ctwjZE3"
+    },
+    {
+      "server_name": "3 (M3U)",
+      "m3u_url": "http://www.mitvpro.online:25461/get.php?username=02026324217511&password=esjB5vcsIahF0bh&type=m3u_plus"
+    }
+  ]
+}
