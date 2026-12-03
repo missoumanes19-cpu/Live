@@ -20,6 +20,12 @@
       "password": "ctwjZE3"
     },
     {
+      "server_name": "vod",
+      "host": "http://arox.tv:80",
+      "username": "1213342327158921",
+      "password": "1213342327158921"
+    },
+    {
       "server_name": "3 (M3U)",
       "m3u_url": "http://www.mitvpro.online:25461/get.php?username=02026324217511&password=esjB5vcsIahF0bh&type=m3u_plus"
     }
