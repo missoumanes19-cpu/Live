@@ -26,6 +26,12 @@
       "username": "1213342327158921",
       "password": "1213342327158921"
     },
+     {
+      "server_name": "vod",
+      "host": "http://bo.myirtv.biz:8080",
+      "username": "2240439310814253",
+      "password": "5921116244979203"
+    },
     {
       "server_name": "3 (M3U)",
       "m3u_url": ""
